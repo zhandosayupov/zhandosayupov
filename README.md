@@ -23,13 +23,13 @@ Looking for a low-latency / HFT / quant developer role.
 
 ## Experience
 
-- **Yandex, Software Engineer, Search** (2023 to 2026): C++ on search quality; SQL and Python for analyzing user and query data. Before that, Software Engineer intern in Yandex.Ads.
-- **ISSAI, Nazarbayev University, Research Assistant Intern** (summer 2022): data collection and deep learning.
+- <img src="https://www.google.com/s2/favicons?domain=yandex.com&sz=64" width="20" height="20" align="absmiddle" alt=""> **Yandex, Software Engineer, Search** (2023 to 2026): C++ on search quality; SQL and Python for analyzing user and query data. Before that, Software Engineer intern in Yandex.Ads.
+- <img src="https://www.google.com/s2/favicons?domain=nu.edu.kz&sz=64" width="20" height="20" align="absmiddle" alt=""> **ISSAI, Nazarbayev University, Research Assistant Intern** (summer 2022): data collection and deep learning.
 
 ## Education
 
-- **Yandex School of Data Analysis**, ML track (expected 2027)
-- **KBTU**, Computer Systems and Software, B.Sc. (2025)
+- <img src="https://www.google.com/s2/favicons?domain=yandexdataschool.com&sz=64" width="20" height="20" align="absmiddle" alt=""> **Yandex School of Data Analysis**, ML track (expected 2027)
+- <img src="https://www.google.com/s2/favicons?domain=kbtu.kz&sz=64" width="20" height="20" align="absmiddle" alt=""> **KBTU**, Computer Systems and Software, B.Sc. (2025)
 
 ## Tools
 
