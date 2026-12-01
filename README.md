@@ -42,5 +42,9 @@ GoogleTest · Google Benchmark · ASan / UBSan / TSan · SQL
 ## GitHub stats
 
 <p>
+  <img src="github-metrics.svg" alt="GitHub metrics">
+</p>
+
+<p>
   <img src="https://streak-stats.demolab.com?user=zhandosayupov&theme=tokyonight&hide_border=true" alt="Contribution streak">
 </p>
