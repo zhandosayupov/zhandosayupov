@@ -1,6 +1,17 @@
-# Hi, I'm Zhandos
+<h1 align="center">Hi, I'm Zhandos</h1>
 
-C++ and backend engineer from Almaty, Kazakhstan. Three years in Search at Yandex, now studying ML at Yandex School of Data Analysis. Looking for a low-latency / HFT / quant developer role.
+<p align="center">
+C++ and backend engineer from Almaty, Kazakhstan.<br>
+Three years in Search at Yandex, now studying ML at Yandex School of Data Analysis.<br>
+Looking for a low-latency / HFT / quant developer role.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/zhandosayupov"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://t.me/zhandosayupov"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="mailto:zhandosayupov@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Codeforces-Expert-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces Expert">
+</p>
 
 ## What I'm building now
 
@@ -22,10 +33,14 @@ C++ and backend engineer from Almaty, Kazakhstan. Three years in Search at Yande
 
 ## Tools
 
-C++20 · CMake · GoogleTest · Google Benchmark · ASan / UBSan / TSan · Python · SQL · Git
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,cmake,py,git,github,linux&theme=dark" alt="C++, CMake, Python, Git, GitHub, Linux">
+</p>
 
-Competitive programming: Codeforces Expert.
+GoogleTest · Google Benchmark · ASan / UBSan / TSan · SQL
 
-## Contact
+## GitHub stats
 
-[Email](mailto:zhandosayupov@gmail.com) · [LinkedIn](https://www.linkedin.com/in/zhandosayupov) · [Telegram](https://t.me/zhandosayupov)
+<p>
+  <img src="https://streak-stats.demolab.com?user=zhandosayupov&theme=tokyonight&hide_border=true" alt="Contribution streak">
+</p>
