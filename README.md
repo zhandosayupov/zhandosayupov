@@ -31,6 +31,10 @@ Looking for a low-latency / HFT / quant developer role.
 - <img src="https://www.google.com/s2/favicons?domain=yandexdataschool.com&sz=64" width="20" height="20" align="absmiddle" alt=""> **Yandex School of Data Analysis**, ML track (expected 2027)
 - <img src="https://www.google.com/s2/favicons?domain=kbtu.kz&sz=64" width="20" height="20" align="absmiddle" alt=""> **KBTU**, Computer Systems and Software, B.Sc. (2025)
 
+## Competitive programming
+- 3x ICPC Northern Eurasia finalist
+- Codeforces Expert (max 1702)
+
 ## Tools
 
 <p>
@@ -38,13 +42,3 @@ Looking for a low-latency / HFT / quant developer role.
 </p>
 
 GoogleTest · Google Benchmark · ASan / UBSan / TSan · SQL
-
-## GitHub stats
-
-<p>
-  <img src="github-metrics.svg" alt="GitHub metrics">
-</p>
-
-<p>
-  <img src="https://streak-stats.demolab.com?user=zhandosayupov&theme=tokyonight&hide_border=true" alt="Contribution streak">
-</p>
